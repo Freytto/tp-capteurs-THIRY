@@ -10,3 +10,8 @@ def lire_mesures(chemin: str) -> list[dict]:
     """
     with open(chemin, newline="", encoding="utf-8") as fichier:
         return list(csv.DictReader(fichier))
+
+
+def depasse_seuil(valeur: float, seuil: float) -> bool:
+    """Return True if the value is above the threshold."""
+    return valeur > seuil
