@@ -15,3 +15,8 @@ def lire_mesures(chemin: str) -> list[dict]:
 def moyenne(valeurs: list[float]) -> float:
     """Return the mean of a list of numbers."""
     return sum(valeurs) / len(valeurs)
+
+
+def depasse_seuil(valeur: float, seuil: float) -> bool:
+    """Return True if the value is above the threshold."""
+    return valeur > seuil
