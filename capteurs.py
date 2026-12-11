@@ -10,3 +10,8 @@ def lire_mesures(chemin: str) -> list[dict]:
     """
     with open(chemin, newline="", encoding="utf-8") as fichier:
         return list(csv.DictReader(fichier))
+
+
+def moyenne(valeurs: list[float]) -> float:
+    """Return the mean of a list of numbers."""
+    return sum(valeurs) / len(valeurs)
